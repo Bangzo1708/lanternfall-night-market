@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERNFALL — Duel of the Night Market</title>
+<meta name="description" content="An original offline card duel: rival lantern-keepers chain Ember, Moon, Bloom and Storm cards to snuff out each other's flame.">
+<meta name="theme-color" content="#0a0e24">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0e24; }
+  #stage { position: fixed; inset: 0; display: grid; place-items: center;
+           background: radial-gradient(120% 90% at 50% 0%, #1b2150 0%, #0a0e24 70%); }
+  #game { display: block; box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(255,196,96,.25);
+          border-radius: 10px; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden;
+            clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"
+    aria-label="Lanternfall, a card duel. Click a card in your hand or press its number key to play it, then end your turn."></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<noscript><p style="color:#ffe9a8;font-family:Georgia,serif;text-align:center;padding:2rem">
+LANTERNFALL needs JavaScript to light its lanterns.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
